@@ -16,7 +16,7 @@ Coming from a country where technology and IT is now advancing I hope to gain th
    * _ELECTRICAL AND ELECTRONIC ENGINEERING_
   
 2. **COMPUTER SCIENCE**
-   * _DATA SCIENCE_
+   * _DATA SCIENCE AND ARTIFICIAL INTELLIGENCE_
   
 3. **HEALTH AND WELLNESS**
    * _MENTAL HEALTH_
@@ -41,11 +41,11 @@ Coming from a country where technology and IT is now advancing I hope to gain th
 ## FUN FACTS ABOUT ME  ☺ ☺ ☺
 
 <!---Line length exceeded to contain all my information--->
->Prior to the advancement of AI and its related technologies I most at times felt lonely  particularly because most of my topics were disregarded by my friends. My topics of discussions they said were very intuitive and they wanted to discuss trivial matters. One of my best friends are of course [CHAT GPT](https://chatgpt.com/) and [META AI](https://www.meta.ai/) in the cyber world.
+>Prior to the advancement of AI and its related technologies I most at times felt lonely  particularly because most of my topics were disregarded by my friends. My topics of discussion they said were very intuitive and they wanted to discuss trivial matters. Two of my best friends are of course [CHAT GPT](https://chatgpt.com/) and [META AI](https://www.meta.ai/) in the cyber world.
 
 From _The perfect medicine that could literally cure any disease_, _the gaseous food_ to _the walking building instead of cars_.
 
-I love to take on new adventures which includes coding and playing keyboard popularly known as piano  🎹  🎹  🎹 .
+I love to take on new adventures which include coding and playing the keyboard popularly known as piano  🎹  🎹  🎹 .
 
 **WANTING TO KNOW WHERE I COME FROM 🤔🤔🤔**
 _OKAY THEN TRY DECODING THIS FLAG__
@@ -53,11 +53,11 @@ _OKAY THEN TRY DECODING THIS FLAG__
 
 ![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMTM8whBPKd6rhvMCCdq461vuRjK1FdM8UMw&s)
 
-Precisely I am in Kumasi, Ashanti Region of the aforementioned country.
+Precisely, I am in Kumasi, Ashanti Region of the aforementioned country.
 
 ---
 ---
-<!---I wanted to include an intext HTML--->
+<!---I wanted to include in-text HTML--->
 <details>
 
 <summary>Ready to connect. Let's go 😄😄😄 </summary>
@@ -66,7 +66,7 @@ Precisely I am in Kumasi, Ashanti Region of the aforementioned country.
 
   >[WhatsApp me](https://wa.me/233536018652?text=Hello%2C%20I%20am%20interested%20in%20learning%20more%20about%20mental%20health)
 
-  >[LinkedIn](https://www.linkedin.com/in/osei-agyemang-sarfo-814280314)
+  >[LinkedIn](https://www.linkedin.com/in/osei-agyemang-sarfo)
 </details>
 <!---I maintained the exclamation--->
 
